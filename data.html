@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data analyst : 4 études, Ronald Oladé Dossou-Kohi</title>
+<meta name="description" content="Quatre études pour une entreprise : clients télécom qui partent, risque de crédit en microfinance, ventes d&#x27;une place de marché, tableau de bord Power BI.">
+<meta name="theme-color" content="#0E2A47">
+<link rel="canonical" href="https://oladk.github.io/data.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ronald Oladé Dossou-Kohi">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Data analyst : 4 études, Ronald Oladé Dossou-Kohi">
+<meta property="og:description" content="Quatre études pour une entreprise : clients télécom qui partent, risque de crédit en microfinance, ventes d&#x27;une place de marché, tableau de bord Power BI.">
+<meta property="og:url" content="https://oladk.github.io/data.html">
+<meta property="og:image" content="https://oladk.github.io/img/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ronald Oladé Dossou-Kohi, statisticien économiste et data analyst, 8 études de données">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/archivo-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre"><div class="cadre"><a class="nom" href="index.html">Ronald Dossou-Kohi</a><nav aria-label="Pages du site"><a href="data.html" aria-current="page">Data analyst</a><a href="statistique.html">Statisticien économiste</a><a href="https://www.linkedin.com/in/ronald-dossoukohi">LinkedIn</a></nav></div></header>
+<main id="contenu">
+<div class="cadre">
+<section class="entete-page"><h1>Data analyst</h1>
+<p class="soustitre">Data et business analyst : tableaux de bord, SQL, clients, ventes, risque</p>
+<p>Quatre études pour une entreprise qui doit décider.</p>
+<section class="experience"><h2>En entreprise : agence marketing et médias, Cotonou, 2024 à 2026</h2><ul><li>Reporting quotidien, hebdomadaire et mensuel de plus de 30 agents terrain.</li><li>Tableaux de bord Power BI partagés à plus de 5 parties prenantes : délais de reporting réduits d&#x27;environ 30 %.</li><li>Ciblage des campagnes à partir des études d&#x27;audience ; bilans présentés au client.</li></ul></section>
+<ul class="sommaire"><li><a href="#telco"><span class="secteur">Télécom</span>Quels clients télécom retenir en premier ?</a></li><li><a href="#microfinance"><span class="secteur">Microfinance et risque de crédit</span>Le crédit de la microfinance béninoise se dégrade‑t‑il ?</a></li><li><a href="#olist"><span class="secteur">Commerce en ligne</span>Pourquoi les ventes d&#x27;une place de marché stagnent-elles ?</a></li><li><a href="#ventes"><span class="secteur">Distribution</span>D&#x27;où vient la baisse des ventes d&#x27;un distributeur ?</a></li></ul></section>
+<article class="etude" id="telco">
+<p class="secteur"><strong>Télécom</strong>Python, Power BI</p>
+<p class="cle"><span class="chiffre">72 %</span><span class="legende">du revenu perdu chaque mois vient des clients fibre sans engagement (environ 100 000 $ sur 139 131 $)</span></p>
+<h2>Les clients fibre sans engagement sont 30 % des clients, mais font 62 % des départs.</h2>
+<p class="question">Un opérateur télécom veut garder ses clients. Où mettre le budget de rétention en premier ?</p>
+<figure><a href="img/telco.png"><picture><source media="(max-width:640px)" srcset="img/m/telco.png" width="870" height="1163"><img src="img/telco.png" alt="Graphique : les trois groupes fibre sans engagement font 7, 6 et 17 % des clients, mais 20, 14 et 28 % des départs." width="1602" height="967" decoding="async"></picture></a></figure>
+<p>Les plus à risque sont dans leur première année : jusqu&#x27;à 74 % d&#x27;entre eux partent. Un score de départ, testé sur des clients jamais vus, trouve 80 partants sur 100 appels, contre 30 au hasard ; pour 500 appels, il prévoyait 399 départs, il y en a eu 404. Sur un marché prépayé, où le départ se lit à l&#x27;arrêt des recharges, la même méthode s&#x27;applique.</p>
+<p class="methode"><strong>Méthode :</strong> régression logistique et XGBoost, modèle choisi sur 80 % des clients et jugé une seule fois sur les 20 % restants ; groupe témoin tiré au hasard pour mesurer l&#x27;effet des appels.</p>
+
+<div class="reco"><strong>Recommandation pour l&#x27;équipe de rétention</strong>Appeler chaque mois les 500 clients au score le plus élevé, en laissant sans appel une partie de la liste tirée au hasard, pour mesurer ce que les appels rapportent. Ne rien dépenser sur les contrats d&#x27;un ou deux ans (6,8 % de départs).</div>
+<p class="donnees">Données publiques : échantillon IBM Telco, 7 043 clients, montants en dollars.</p>
+<p class="lire"><a href="pdf/telco_note.pdf">Lire la note d'une page</a><span class="poids">PDF, 93 Ko</span></p>
+<p class="autres"><a href="pdf/telco_support.pdf">Présentation (PDF, 386 Ko)</a> · <a href="https://github.com/Oladk/telco-churn-analysis">Code (GitHub)</a></p>
+<p class="autres"><a href="pdf/telco2_note.pdf">Le score de départ : quels clients appeler chaque mois (note, PDF)</a></p>
+</article>
+<article class="etude" id="microfinance">
+<p class="secteur"><strong>Microfinance et risque de crédit</strong>Python, Excel, Power BI</p>
+<p class="cle"><span class="chiffre">24,1 milliards</span><span class="legende">de FCFA de créances en souffrance fin 2025, contre 10,0 milliards fin 2022, quand les crédits progressent de 18 %</span></p>
+<h2>Microfinance au Bénin : les créances en souffrance remontent de 4,4 % à 9,0 % des crédits en trois ans, au-dessus de l&#x27;UMOA (7,5 %).</h2>
+<p class="question">Une banque ou un bailleur finance des institutions de microfinance au Bénin. Le risque de crédit se dégrade‑t‑il, et où agir ?</p>
+<figure><a href="img/microfinance.png"><picture><source media="(max-width:640px)" srcset="img/m/microfinance.png" width="849" height="929"><img src="img/microfinance.png" alt="Graphique : créances en souffrance fin 2025, 9,0 % au Bénin contre 7,5 % pour l&#x27;UMOA ; seul le Niger est plus haut, à 10,5 % (hors Guinée-Bissau)." width="1602" height="779" loading="lazy" decoding="async"></picture></a></figure>
+<p>Fin 2022 était un point bas : le taux était déjà de 9,3 % mi-2017. Mais le Bénin est aujourd&#x27;hui le deuxième pays le plus dégradé de l&#x27;UMOA, hors Guinée-Bissau. La croissance des crédits ne repose pas sur les dépôts : 1,40 FCFA de crédit pour 1 FCFA de dépôt, contre 1,05 dans l&#x27;UMOA. Le Bénin compte 19 % des membres de l&#x27;UMOA, mais seulement 9 % des crédits.</p>
+<p class="methode"><strong>Méthode :</strong> extraction de 20 publications semestrielles de la BCEAO (2015 à 2025), contrôle des totaux publiés, comparaison des huit pays de l&#x27;UMOA.</p>
+
+<div class="reco"><strong>Recommandation pour un bailleur ou une banque qui refinance ces institutions</strong>Suivre chaque trimestre le portefeuille à risque, institution par institution ; revoir l&#x27;octroi et le recouvrement dans les institutions les plus dégradées ; préparer un plan de refinancement.</div>
+<p class="donnees">Données publiques : BCEAO, indicateurs des systèmes financiers décentralisés de l&#x27;UMOA. L&#x27;échantillon passe de 14 à 21 institutions au Bénin : une partie de la croissance vient de l&#x27;échantillon.</p>
+<p class="lire"><a href="pdf/microfinance_note.pdf">Lire la note d'une page</a><span class="poids">PDF, 91 Ko</span></p>
+<p class="autres"><a href="pdf/microfinance_support.pdf">Présentation (PDF, 397 Ko)</a> · <a href="https://github.com/Oladk/microfinance-benin-diagnostic">Code (GitHub)</a></p>
+
+</article>
+<article class="etude" id="olist">
+<p class="secteur"><strong>Commerce en ligne</strong>SQL, Power BI</p>
+<p class="cle"><span class="chiffre">−10 %</span><span class="legende">d&#x27;acheteurs de janvier à août 2018, quand les vendeurs actifs augmentent de 31 %</span></p>
+<h2>Sur une place de marché, les ventes par vendeur baissent de 31 % en huit mois : le problème est la demande, pas l&#x27;offre.</h2>
+<p class="question">Une place de marché signe de nouveaux vendeurs, mais ses ventes ne progressent plus. Pourquoi ?</p>
+<figure><a href="img/olist.png"><picture><source media="(max-width:640px)" srcset="img/m/olist.png" width="861" height="966"><img src="img/olist.png" alt="Graphique : de janvier à août 2018, les vendeurs actifs passent à l&#x27;indice 131, les acheteurs à 90 et les ventes par vendeur à 69." width="1595" height="884" loading="lazy" decoding="async"></picture></a></figure>
+<p>Plus de vendeurs se partagent moins d&#x27;acheteurs. Autre constat : 72 % des commandes en retard étaient parties à l&#x27;heure de chez le vendeur. Le retard naît surtout pendant le transport.</p>
+<p class="methode"><strong>Méthode :</strong> SQL en trois couches (tables de départ, tables d&#x27;analyse, contrôles de qualité), indices base 100, cohortes de vendeurs.</p>
+<details class="sql"><summary>Voir un extrait du SQL : activité de chaque vendeur, mois par mois</summary><pre><code>SELECT
+    i.seller_id,
+    i.purchase_month,
+    COUNT(DISTINCT i.order_id) AS orders,
+    SUM(i.price)               AS gmv
+FROM marts.fct_order_items AS i, staging.params AS p
+WHERE i.is_valid_order
+  AND i.purchase_month &gt;= p.period_start AND i.purchase_month &lt; p.period_end
+GROUP BY i.seller_id, i.purchase_month
+ORDER BY i.seller_id, i.purchase_month;</code></pre></details>
+<div class="reco"><strong>Recommandation pour la direction</strong>Relancer la demande avant de signer plus de vendeurs : suivre les acheteurs actifs à côté des vendeurs signés, et la durée du transport chaque mois.</div>
+<p class="donnees">Données publiques : Olist, 97 910 commandes. Les commandes sont un échantillon : les écarts comptent plus que les niveaux.</p>
+<p class="lire"><a href="pdf/olist_note.pdf">Lire la note d'une page</a><span class="poids">PDF, 87 Ko</span></p>
+<p class="autres"><a href="pdf/olist_support.pdf">Présentation (PDF, 389 Ko)</a> · <a href="https://github.com/Oladk/seller-growth-analytics">Code (GitHub)</a></p>
+
+</article>
+<article class="etude" id="ventes">
+<p class="secteur"><strong>Distribution</strong>SQL, Power BI, DAX</p>
+<p class="cle"><span class="chiffre">−33 %</span><span class="legende">de chiffre d&#x27;affaires de 2023 à 2025, de 43,8 à 29,3 millions de dollars</span></p>
+<h2>Distributeur d&#x27;électronique : 79 % de la baisse des ventes vient des États-Unis, à marge stable.</h2>
+<p class="question">D&#x27;où vient la baisse du chiffre d&#x27;affaires, et quel tableau de bord permet de la suivre ?</p>
+<figure><a href="img/ventes.png"><img src="img/ventes.png" alt="Capture du tableau de bord Power BI : chiffre d&#x27;affaires 2025 de 29,3 millions de dollars, en recul de 7,5 % sur 2024, taux de marge de 56 %." width="1205" height="670" loading="lazy" decoding="async"></a></figure>
+<p>La baisse se partage en deux : commandes −18 %, panier moyen −19 %. Les clients actifs passent de 16 532 à 13 834 et achètent des produits moins chers. Les 21 magasins américains reculent tous, de 40 à 59 %. Le tableau de bord a quatre pages, un dictionnaire d&#x27;indicateurs et une formation de 45 minutes.</p>
+<p class="methode"><strong>Méthode :</strong> modèle en étoile et requêtes SQL, mesures DAX, sécurité par continent dans Power BI ; 18 contrôles de qualité ; chiffres du tableau de bord recoupés avec le SQL.</p>
+
+<div class="reco"><strong>Recommandation pour la direction commerciale</strong>Commencer par les États-Unis, en interrogeant les responsables des 21 magasins ; suivre chaque mois les clients actifs et le prix moyen de l&#x27;unité vendue, à côté du chiffre d&#x27;affaires.</div>
+<p class="donnees">Données générées par un programme (Contoso Data Generator, licence MIT) pour une entreprise fictive : environ 100 000 commandes.</p>
+<p class="lire"><a href="pdf/ventes_note.pdf">Lire la note d'une page</a><span class="poids">PDF, 88 Ko</span></p>
+<p class="autres"><a href="pdf/ventes_support.pdf">Présentation (PDF, 648 Ko)</a> · <a href="https://github.com/Oladk/sales-performance-powerbi">Code (GitHub)</a></p>
+
+</article>
+<p class="ailleurs">Autres études sur GitHub : <a href="https://github.com/Oladk/ab-test-decision-playbook">test A/B d&#x27;un jeu mobile</a>, <a href="https://github.com/Oladk/kiva-inclusion-analysis">microcrédit Kiva en Afrique</a>.</p>
+<section class="contact" id="contact"><h2>Contact</h2>
+<div class="actions"><a class="bouton" href="https://www.linkedin.com/in/ronald-dossoukohi">M'écrire sur LinkedIn</a><a href="pdf/cv_data_analyst.pdf">CV data analyst (PDF, 321 Ko)</a><a href="pdf/cv_statisticien_economiste.pdf">CV statisticien économiste (PDF, 330 Ko)</a><a href="https://github.com/Oladk">GitHub</a></div></section>
+</div>
+</main>
+<footer class="pied"><div class="cadre">
+<p>Ces études sont des travaux personnels sur des données publiques, citées sous chacune, sauf le tableau de bord des ventes, bâti sur des données générées par un programme. Aucune n&#x27;a été commandée par une institution et aucune donnée d&#x27;un employeur n&#x27;est utilisée. Les destinataires des recommandations sont imaginés pour poser une vraie question de décision.</p>
+</div></footer>
+</body>
+</html>
